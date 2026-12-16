@@ -7,7 +7,7 @@ A team analysis of how temperature change, CO₂ emissions, and global sea level
 ![Average temperature change by country, 1993–2021](images/avg-temperature-change-by-country.png)
 
 ## Overview
-- **Context:** CS176: Data Engineering in Python, team of 4, <!-- TODO: confirm month and year -->
+- **Context:** CS176: Data Engineering in Python, Purdue University, Spring 2025 (team of 4)
 - **Question:** How have temperature, CO₂ emissions, and sea level changed over time, and do the countries warming fastest match the countries emitting the most?
 - **Countries:** United States, China, France, Italy, Germany, Turkey, India, Brazil, Sweden, Egypt
 - **My role:** I wrote all of the Python code (data cleaning, summary statistics, and every chart), using AI coding tools to help write it. I also worked with the team on choosing the datasets and building the presentation.
@@ -19,7 +19,7 @@ Three public datasets, filtered to the 10 countries and the study period. The CS
 |---|---|---|
 | Temperature change by country (°C) | Kaggle | 1993–2021 |
 | CO₂ emissions by country (tons) | Kaggle | 1993–2021 |
-| Global mean sea level, GIA-adjusted (mm, satellite) | <!-- TODO: confirm source --> | 2000–2020 |
+| Global mean sea level, GIA-adjusted (mm, satellite) | Public satellite sea-level dataset | 2000–2020 |
 
 ## Approach
 1. Filtered each dataset to the target countries and years, reshaped the temperature data from wide (one column per year) to long format, and dropped missing values.
@@ -64,7 +64,7 @@ Three public datasets, filtered to the 10 countries and the study period. The CS
 ## Limitations
 - The link between CO₂, temperature, and sea level is based on comparing charts visually; no correlation or regression was calculated.
 - Sea level is a single global measure, so it can't be compared country by country.
-- The CO₂ figures are very large for annual values (global annual emissions are roughly 37 billion tons), and the series rises steadily every year, so the source column may be cumulative emissions since 1750 rather than yearly emissions. <!-- TODO: confirm with dataset documentation -->
+- The CO₂ figures are very large for annual values (global annual emissions are roughly 37 billion tons), and the series rises steadily every year, so the source column may be cumulative emissions since 1750 rather than yearly emissions.
 - Ten countries were chosen for comparison, not as a representative sample.
 
 ## Skills Demonstrated
