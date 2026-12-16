@@ -7,10 +7,10 @@ A team analysis of how temperature change, CO₂ emissions, and global sea level
 ![Average temperature change by country, 1993–2021](images/avg-temperature-change-by-country.png)
 
 ## Overview
-- **Context:** <!-- TODO: confirm course name / number --> class project, team of 4, <!-- TODO: confirm month and year -->
+- **Context:** CS176: Data Engineering in Python, team of 4, <!-- TODO: confirm month and year -->
 - **Question:** How have temperature, CO₂ emissions, and sea level changed over time, and do the countries warming fastest match the countries emitting the most?
 - **Countries:** United States, China, France, Italy, Germany, Turkey, India, Brazil, Sweden, Egypt
-- **My role:** <!-- TODO: confirm Luke's part (e.g. which dataset/analysis, slides) -->
+- **My role:** I took a lead role on the team and handled a large share of the work. <!-- TODO: name the specific parts (e.g. which datasets, the code, the slides) -->
 
 ## Data
 Three public datasets, filtered to the 10 countries and the study period. The CSVs are not included in the repo; [`data/README.md`](data/README.md) lists the sources and file names.
